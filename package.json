@@ -1,0 +1,11 @@
+{
+  "name": "free-moving-kit",
+  "version": "1.0.0",
+  "description": "Free printable, fillable moving kit for people moving house. Credit Asdale Dynamics, LLC.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/kit.test.js"
+  },
+  "license": "MIT"
+}

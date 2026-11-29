@@ -1,0 +1,41 @@
+/* Free Moving Kit — printable styles, credit Asdale Dynamics, LLC */
+* { box-sizing: border-box; }
+html { font-size: 11pt; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1a1a1a;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+header, main, footer, nav, section {
+  padding: 0 2rem;
+}
+h1 { font-size: 1.9rem; margin: 1rem 0 0.25rem; }
+h2 { font-size: 1.3rem; margin: 1.5rem 0 0.5rem; border-bottom: 1px solid #999; padding-bottom: 0.25rem; }
+p { margin: 0.6rem 0; }
+.subtitle { font-style: italic; color: #444; }
+.credit { font-size: 0.85rem; color: #555; margin-top: 1.5rem; }
+nav { margin: 1rem 0; }
+nav a { color: #1a4a8a; text-decoration: none; margin-right: 0.75rem; }
+nav a:hover { text-decoration: underline; }
+
+ul.checklist { list-style: none; padding-left: 0; margin: 0.6rem 0; }
+ul.checklist li { margin: 0.45rem 0; }
+ul.checklist input[type="checkbox"] { margin-right: 0.5rem; }
+
+form label { margin-right: 1rem; }
+input[type="text"], input[type="date"] { padding: 0.25rem; }
+
+footer { margin-top: 2rem; font-size: 0.85rem; color: #555; border-top: 1px solid #ccc; padding-top: 1rem; }
+
+/* Print: drop nav and footer links, keep content on one page where possible */
+@media print {
+  body { background: #fff; color: #000; }
+  header nav, footer, .no-print { display: none !important; }
+  h2 { page-break-after: avoid; }
+  section { page-break-inside: avoid; }
+  ul.checklist li { break-inside: avoid; }
+  a[href]::after { content: none; }
+}
