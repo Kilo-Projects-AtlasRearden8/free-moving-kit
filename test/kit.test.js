@@ -40,14 +40,27 @@ describe("free moving kit", () => {
     assert.ok(existsSync(join(KIT, "kit-styles.css")), "missing kit-styles.css");
   });
 
-  it("README has a Usage section", () => {
+  it("README has a Usage section with copy-paste commands", () => {
     const readme = readFileSync(join(ROOT, "README.md"), "utf8");
     assert.ok(/^#{1,6}\s*Usage\s*$/m.test(readme), "README missing Usage section");
+    assert.ok(readme.includes("```"), "README missing code blocks");
+    assert.ok(
+      /open\s+kit\//.test(readme),
+      "README missing copy-paste kit commands",
+    );
   });
 
   it("README credits Asdale Dynamics, LLC", () => {
     const readme = readFileSync(join(ROOT, "README.md"), "utf8");
     assert.ok(readme.includes("Asdale Dynamics, LLC"), "README missing credit");
+  });
+
+  it("README has a who-this-is-for section", () => {
+    const readme = readFileSync(join(ROOT, "README.md"), "utf8");
+    assert.ok(
+      /who this is for/i.test(readme),
+      "README missing who-this-is-for section",
+    );
   });
 
   it("LICENSE has exact copyright line", () => {

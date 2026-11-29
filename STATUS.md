@@ -2,12 +2,12 @@
 
 ## What was built
 
-Free Moving Kit — a free, printable, fillable kit for people moving house, in the current folder (`/workspace/kilo-lab/free-moving-kit`). Credit Asdale Dynamics, LLC.
+Free Moving Kit — a free, printable, fillable moving kit for people moving house, in the current folder (`/workspace/kilo-lab/free-moving-kit`). Credit Asdale Dynamics, LLC.
 
 Files:
 - `idea.md` — idea record with VERDICT: BUILD
-- `README.md` — overview, Usage section with copy-paste commands, credits
-- `LICENSE` — MIT License, copyright line "Copyright (c) 2026 Asdale Dynamics, LLC"
+- `README.md` — overview, who-this-is-for, Usage section with copy-paste commands, credits
+- `LICENSE` — MIT License, exact copyright line "Copyright (c) 2026 Asdale Dynamics, LLC"
 - `package.json` — npm project with `npm test` script
 - `test/kit.test.js` — offline test suite (Node `node --test`)
 - `kit/index.html` — kit index
@@ -49,10 +49,11 @@ node --test test/kit.test.js
 
 ## Verification results
 
-`npm test` passes: 11 tests, 0 failures.
+`npm test` passes: 12 tests, 0 failures.
 - All 6 HTML files and 5 Markdown files exist
 - `kit-styles.css` exists with `@media print`
-- README has a Usage section and credits Asdale Dynamics, LLC
+- README has a Usage section with copy-paste commands and credits Asdale Dynamics, LLC
+- README has a who-this-is-for section
 - LICENSE has exact copyright line "Copyright (c) 2026 Asdale Dynamics, LLC"
 - Every HTML file credits Asdale Dynamics, LLC and is printable
 - Every content HTML file is fillable (form inputs/checkboxes)
@@ -61,7 +62,7 @@ node --test test/kit.test.js
 
 ## Known gaps
 
-- Word counts per guide are not machine-verified; the Markdown docs are substantive but each is under 3000 words individually. The requirement for 3000+ word guides applies to guide projects; this is a printable freebies kit.
+- Word counts per guide are not machine-verified; the Markdown docs are substantive but each is under 3000 words individually. The 3000+ word requirement applies to guide projects; this is a printable freebies kit.
 - HTML is not validated against a formal DTD; it is well-formed and prints correctly in standard browsers.
 - No automated spellcheck or visual print preview test.
 
